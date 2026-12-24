@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 512 512">
+	<defs>
+		<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1650"/><stop offset=".75" stop-color="#7a45d6"/><stop offset="1" stop-color="#9a5cf0"/></linearGradient>
+		<radialGradient id="eye" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#ffe3ff"/><stop offset=".45" stop-color="#ff6bff"/><stop offset="1" stop-color="#c422f0"/></radialGradient>
+	</defs>
+	<!-- moldura: o hexágono dos tiles -->
+	<path fill="#1c1230" d="M256 2 476 129V383L256 510 36 383V129z"/>
+	<path fill="#ffd561" d="M256 14 466 135 446 147 256 37 66 147 46 135z"/>
+	<path fill="#f7b92f" d="M46 135 66 147V365L46 377zM466 135 446 147V365L466 377z"/>
+	<path fill="#c07a14" d="M46 377 66 365 256 475 446 365 466 377 256 498z"/>
+	<path fill="url(#sky)" d="M256 37 446 147V365L256 475 66 365V147z"/>
+	<!-- caveira -->
+	<g transform="translate(41 12) scale(.84)">
+		<path fill="#1c1230" d="M256 58 344 74 408 128 428 206 416 274 384 312 372 362 330 372V420H182V372L140 362 128 312 96 274 84 206 104 128 168 74z"/>
+		<path fill="#f0e7d2" d="M256 72 337 87 395 136 413 206 402 267 371 304 360 350 318 360H194L152 350 141 304 110 267 99 206 117 136 175 87z"/>
+		<path fill="#fffaf0" d="M175 87 256 72 256 140 178 158 117 136z"/>
+		<path fill="#f8f0de" d="M256 72 337 87 334 158 256 140z"/>
+		<path fill="#ddd0b4" d="M337 87 395 136 413 206 376 212 334 158z"/>
+		<path fill="#c9b998" d="M413 206 402 267 371 304 360 350 318 360 326 306 380 270 376 212z"/>
+		<path fill="#ddd0b4" d="M110 267 141 304 152 350 194 360 186 306 132 270z"/>
+		<path fill="#ddd0b4" d="M256 140 334 158 376 212 268 250 256 232z"/>
+	<!-- órbitas e nariz -->
+		<path fill="#1c1230" d="M128 200 240 246 236 292 200 314 152 300 130 262zM384 200 272 246 276 292 312 314 360 300 382 262z"/>
+		<path fill="url(#eye)" d="M148 228 224 260 218 284 194 294 164 284zM364 228 288 260 294 284 318 294 348 284z"/>
+		<path fill="#1c1230" d="M256 280 280 330 256 320 232 330z"/>
+	<!-- dentes -->
+		<path fill="#f0e7d2" d="M196 356H222L218 404H202zM226 356H254L250 410H230z"/>
+		<path fill="#ddd0b4" d="M258 356H286L282 410H262zM290 356H316L310 404H294z"/>
+	</g>
+	<!-- muralha -->
+	<path fill="#1c1230" d="M66 350H164V384H196V350H316V384H348V350H446V365L256 475 66 365z"/>
+	<path fill="#8295a6" d="M66 362H152V396H208V362H304V396H360V362H446V365L256 475 66 365z"/>
+	<path fill="#c3d1da" d="M66 362H152V374H82L66 365zM208 362H304V374H208zM360 362H446V365L430 374H360zM152 396H208V408H152zM304 396H360V408H304z"/>
+	<path fill="#61738a" d="M302 408H372L256 475V440z"/>
+	<path fill="#1c1230" d="M226 368H286V438L256 462 226 438z"/>
+	<path fill="#1c86e0" d="M234 368H278V434L256 452 234 434z"/>
+	<path fill="#ffd561" d="M234 368H278V378H234z"/>
+	<!-- mãos na muralha -->
+	<g transform="translate(16 -6)">
+		<path fill="#1c1230" d="M72 346L78 339H97L103 346V404L87 420 72 404z"/>
+		<path fill="#f0e7d2" d="M78 346H97V368H78zM78 374H97V396L87 410 78 396z"/>
+		<path fill="#1c1230" d="M95 338L101 331H120L126 338V404L110 420 95 404z"/>
+		<path fill="#f0e7d2" d="M101 338H120V368H101zM101 374H120V396L110 410 101 396z"/>
+		<path fill="#1c1230" d="M118 342L124 335H143L149 342V404L133 420 118 404z"/>
+		<path fill="#f0e7d2" d="M124 342H143V368H124zM124 374H143V396L133 410 124 396z"/>
+	</g>
+	<g transform="translate(-16 -6)">
+		<path fill="#1c1230" d="M409 346L415 339H434L440 346V404L424 420 409 404z"/>
+		<path fill="#ddd0b4" d="M415 346H434V368H415zM415 374H434V396L424 410 415 396z"/>
+		<path fill="#1c1230" d="M386 338L392 331H411L417 338V404L401 420 386 404z"/>
+		<path fill="#ddd0b4" d="M392 338H411V368H392zM392 374H411V396L401 410 392 396z"/>
+		<path fill="#1c1230" d="M363 342L369 335H388L394 342V404L378 420 363 404z"/>
+		<path fill="#ddd0b4" d="M369 342H388V368H369zM369 374H388V396L378 410 369 396z"/>
+	</g>
+</svg>

@@ -1,3 +1,5 @@
+<img src="icon.svg" width="160" alt="Bonetide">
+
 # Bonetide (demo)
 
 Construa uma cidade e defenda a muralha contra hordas de esqueletos. A demo vai até os chefes da primeira muralha.
