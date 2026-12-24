@@ -8,6 +8,7 @@ Construa uma cidade e defenda a muralha contra hordas de esqueletos. A demo vai 
 
 - **[Windows](https://github.com/maicomamaco/bonetide-demo/releases/latest/download/Bonetide-Demo-Windows.zip)**: extraia o .zip e abra `Bonetide-Demo.exe`. / *Extract the .zip and open `Bonetide-Demo.exe`.*
 - **[Linux](https://github.com/maicomamaco/bonetide-demo/releases/latest/download/Bonetide-Demo-Linux.zip)**: extraia o .zip e abra `Bonetide-Demo.x86_64`. / *Extract the .zip and open `Bonetide-Demo.x86_64`.*
+- **[Navegador / Browser](https://maicomamaco.github.io/bonetide-demo/)**: jogue sem baixar nada. / *Play without downloading.*
 
 O Windows pode avisar que o programa é desconhecido, porque a demo ainda não tem assinatura digital: clique em "Mais informações" e em "Executar assim mesmo".
 
