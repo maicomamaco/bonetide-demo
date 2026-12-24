@@ -2,9 +2,9 @@
 
 # Bonetide (demo)
 
-Construa uma cidade e defenda a muralha contra hordas de esqueletos. A demo vai até os chefes da primeira muralha.
+Construa uma cidade e defenda a muralha contra hordas de esqueletos. A demo vai até o Golem da onda 10.
 
-*Build a city and hold the wall against hordes of skeletons. The demo runs up to the bosses of the first wall. The game is in Portuguese and English.*
+*Build a city and hold the wall against hordes of skeletons. The demo runs up to the Golem of wave 10. The game is in Portuguese and English.*
 
 ## Baixar / Download
 
